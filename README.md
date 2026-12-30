@@ -1,10 +1,12 @@
 # FlexPro
 
+Website: **[flexpro.sachal.work](https://flexpro.sachal.work)**
+
 FlexPro is a Flutter app for FAST NUCES students that makes the Flex experience easier to use on mobile. It brings the most important academic tools into one place: dashboard, marks, attendance, transcript, GPA calculator, faculty directory, and past papers.
 
 <p align="center">
-	<a href="https://github.com/Sachal2508/FlexPro-/releases">
-		<img src="https://img.shields.io/github/v/release/Sachal2508/FlexPro-?include_prereleases&label=latest%20release" alt="Latest release" />
+	<a href="https://github.com/Sachal2508/FlexPro-App/releases">
+		<img src="https://img.shields.io/github/v/release/Sachal2508/FlexPro-App?include_prereleases&label=latest%20release" alt="Latest release" />
 	</a>
 	<img src="https://img.shields.io/badge/built%20with-Flutter-02569B?logo=flutter&logoColor=white" alt="Built with Flutter" />
 	<img src="https://img.shields.io/badge/platform-Android%20%7C%20iOS%20%7C%20Web-111827" alt="Platforms" />
@@ -75,7 +77,7 @@ FlexPro is a Flutter app for FAST NUCES students that makes the Flex experience 
 
 The latest APKs, changelogs, and build notes are published in GitHub Releases:
 
-https://github.com/Sachal2508/FlexPro-/releases
+https://github.com/Sachal2508/FlexPro-App/releases
 
 ## Tech Stack
 
